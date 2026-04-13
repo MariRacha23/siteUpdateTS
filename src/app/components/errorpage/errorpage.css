@@ -1,0 +1,41 @@
+.container {
+     background-image: url(/images/error.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 1;
+}
+
+.error-title {
+    font-family: montserrat1;
+    font-size: 48px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    padding: 20px 30px;
+}
+.error-message {
+    font-family: montserrat1;
+    font-size: 24px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    padding: 0px 30px 40px;
+
+}
+.home-link {
+    font-family: montserrat1;
+    font-size: 18px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    border: 2px solid white;
+    padding: 30px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.home-link:hover {
+    background-color: white;
+    color: black;
+}

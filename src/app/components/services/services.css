@@ -1,0 +1,157 @@
+.container {
+    background-image: url(/images/mountains-blue.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 50px;
+}
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainline {
+    border: none;
+    height: 1px;
+    background-color: black;
+    margin: 20px 0;
+    width: 50px;
+
+}
+
+
+.services input[type="radio"] {
+    display: none;
+}
+
+.tabs {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.tabs label {
+    cursor: pointer;
+    padding-bottom: 6px;
+    font-weight: 500;
+    color: #555;
+    position: relative;
+}
+
+#all:checked~.tabs label[for="all"],
+#personal:checked~.tabs label[for="personal"],
+#career:checked~.tabs label[for="career"] {
+    color: #000;
+}
+
+#all:checked~.tabs label[for="all"]::after,
+#personal:checked~.tabs label[for="personal"]::after,
+#career:checked~.tabs label[for="career"]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: #000;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 30px;
+    font-family: montserrat1;
+    font-size: 16px;
+    line-height: 2;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.time {
+    padding: 10px 0 10px;
+}
+
+.cardbtn {
+    background: #000;
+    border: none;
+    padding: 15px 30px;
+    width: 150px;
+    color: white;
+
+}
+
+.cardbtn:hover {
+    text-decoration: underline;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #eee;
+    text-align: center;
+    padding: 30px;
+    max-width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#personal:checked~.cards .career {
+    display: none;
+}
+
+#career:checked~.cards .personal {
+    display: none;
+}
+
+.mobileServices {
+    display: none;
+
+}
+
+@media (max-width: 980px) {
+    .services .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .header {
+        padding-left: 15px;
+    }
+
+}
+
+@media (max-width: 770px) {
+    .services .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .tabs {
+        display: none;
+    }
+
+    .mobileServices,
+    select {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 280px;
+        height: 42px;
+        padding: 10px;
+        margin-bottom: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-width: 320px) {
+    .tabs {
+        padding-left: 10px;
+    }
+
+}

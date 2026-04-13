@@ -1,0 +1,60 @@
+.active{
+    color: rgb(41, 241, 241);
+}
+
+.siteheader {
+    position: fixed;
+    width: 100%;
+    height: auto;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: white;
+}
+
+.headermain {
+    display: flex;
+    max-width: 1100px;
+    margin: auto;
+    position: relative;
+}
+.headertitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    padding-top: 10px;
+}
+
+.allan a {
+    font-family: montserrat;
+    font-size: 20px;
+    letter-spacing: 0.2em;
+    line-height: 2;
+}
+.Personal a {
+    font-family: montserrat;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    line-height: 0.5;
+}
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 50%;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    font-family: montserrat;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+}
+
